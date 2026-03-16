@@ -1,4 +1,4 @@
 from django.contrib import admin
-from .models import Information
+from .models import UserInfo
 
-admin.site.register(Information)
+admin.site.register(UserInfo)
