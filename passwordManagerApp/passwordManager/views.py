@@ -7,7 +7,7 @@ from .models import Information
 def index(request):
     user_information = Information.objects.filter(user=request.user)
     context = {'credentials': user_information}
-    return render(request, 'vault/index.html', context)
+    return render(request, 'passwordManager/index.html', context)
 
 
 @login_required
@@ -25,6 +25,4 @@ def add_information(request):
         )
         return redirect('index')
 
-    return render(request, 'vault/add.html')
-
-)
+    return render(request, 'passwordManager/add.html')
