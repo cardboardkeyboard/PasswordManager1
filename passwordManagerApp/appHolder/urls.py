@@ -19,7 +19,7 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('passwordManager.urls'))
+    path('', include('çpasswordManager.urls'))
 ]
 
 """ Tort man """
